@@ -46,6 +46,39 @@
 }
 
 :root {
+  /* =========================
+     Foxberry mods — light-variant values for Nord colors
+     https://github.com/miskiewiczm/foxberry/blob/main/docs/PALETTE.md
+     ========================= */
+
+  /* Surfaces & text (light) */
+  --foxberry-bg: #e5e9f0;          /* page / terminal background */
+  --foxberry-bg-raised: #eff2f6;   /* editor / active tab */
+  --foxberry-panel: #dfe3ea;       /* panels / tab bar */
+  --foxberry-chrome: #d1d6e0;      /* title bar / status bar */
+  --foxberry-surface: #d8dee9;     /* panel / selection */
+  --foxberry-line: #c9d0dc;        /* lines / separators */
+  --foxberry-text: #3b4252;        /* base text */
+  --foxberry-text-strong: #2e3440; /* headings */
+  --foxberry-text-dim: #4c566a;    /* dimmed text */
+  --foxberry-comment: #6a7488;     /* code comments */
+  --foxberry-hint: #8e97a8;        /* hints / very dim text */
+
+  /* Accent mods per Nord color: text / bright / badge */
+  --nord7-text: #36816f;  --nord7-bright: #489784;   --nord7-badge: #b6d3d2;
+  --nord8-text: #287f92;  --nord8-bright: #3b95a9;   --nord8-badge: #acd3de;
+  --nord9-text: #5374b3;  --nord9-bright: #658acd;   --nord9-badge: #a7bdd4;
+  --nord10-text: #3f79a8; --nord10-bright: #5e81ac;  --nord10-badge: #96adc9;
+  --nord11-text: #be525a; --nord11-bright: #da656d;  --nord11-badge: #d5989e;
+  --nord12-text: #b15e37; --nord12-bright: #cc7248;  --nord12-badge: #deab9b;
+  --nord13-text: #967044; --nord13-bright: #ad8455;  --nord13-badge: #e5c4a1;
+  --nord14-text: #4e8044; --nord14-bright: #619756;  --nord14-badge: #aac396;
+  --nord15-text: #986393; --nord15-bright: #b077ab;  --nord15-badge: #cab0c6;
+  --foxberry-accent: #c68b9d;        --foxberry-accent-text: #a35e75;
+  --foxberry-accent-bright: #bc7890; --foxberry-accent-badge: #dec0cc;
+}
+
+:root {
   --nord-background: var(--nord6);
   --nord-search-bg: var(--nord6);
   --nord-search-border: var(--nord4);
