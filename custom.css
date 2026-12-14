@@ -76,10 +76,12 @@
   --nord15-text: #986393; --nord15-bright: #b077ab;  --nord15-badge: #cab0c6;
   --foxberry-accent: #c68b9d;        --foxberry-accent-text: #a35e75;
   --foxberry-accent-bright: #bc7890; --foxberry-accent-badge: #dec0cc;
+
+  --foxberry-bg-lighter: color-mix(in oklch, var(--foxberry-bg), white 50%);
 }
 
 :root {
-  --nord-background: var(--foxberry-bg);
+  --nord-background: var(--foxberry-bg-lighter);
   --nord-search-bg: var(--foxberry-bg);
   --nord-search-border: var(--foxberry-line);
   --nord-foreground: var(--foxberry-text);
@@ -100,7 +102,6 @@
   --color-search-input-border: var(--foxberry-line);
   --app-search-text: var(--foxberry-text);
 
-  --nord6-lighter: color-mix(in oklch, var(--nord6), white 50%);
 }
 
 .theme_dark,
@@ -128,14 +129,8 @@
 }
 
 body {
-  background-color: var(--nord6-lighter);
-  color: var(--nord-foreground);
-}
-
-/* Dark mode: body must use the dark background (--nord6-lighter stays near-white) */
-.theme_dark body,
-.theme_moon_dark body {
   background-color: var(--nord-background);
+  color: var(--nord-foreground);
 }
 
 /* Search field: ayu accent outline while typing */
