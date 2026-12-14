@@ -132,6 +132,12 @@ body {
   color: var(--nord-foreground);
 }
 
+/* Dark mode: body must use the dark background (--nord6-lighter stays near-white) */
+.theme_dark body,
+.theme_moon_dark body {
+  background-color: var(--nord-background);
+}
+
 /* Search field: ayu accent outline while typing */
 .search-form .search-input-container:focus-within {
   border-color: var(--nord-accent);
