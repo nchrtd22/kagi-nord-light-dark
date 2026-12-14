@@ -99,6 +99,8 @@
   --input-bg: var(--nord6);
   --color-search-input-border: var(--nord4);
   --app-search-text: var(--nord2);
+
+  --nord6-lighter: color-mix(in oklch, var(--nord6), white 50%);
 }
 
 .theme_dark,
@@ -126,9 +128,7 @@
 }
 
 body {
-  font-family: sans-serif;
-  font-size: 16px;
-  background-color: var(--nord-background);
+  background-color: var(--nord6-lighter);
   color: var(--nord-foreground);
 }
 
