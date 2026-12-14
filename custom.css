@@ -48,48 +48,48 @@
 :root {
   --nord-background: var(--nord6);
   --nord-search-bg: var(--nord6);
-  --nord-search-border: var(--nord6);
-  --nord-foreground: var(--nord3);
-  --nord-comment: var(--nord15);
-  --nord-accent: var(--nord12);
-  --nord-on-accent: var(--nord0);
-  --nord-accent-text: var(--nord11);
-  --nord-blue: var(--nord10);
-  --nord-purple: var(--nord10);
-  --nord-green: var(--nord1);
-  --nord-orange: var(--nord11);
-  --nord-title: var(--nord10);
-
-  --search-result-title: var(--nord10);
-  --result-item-title-border: transparent;
-  --color-search-input: var(--nord6);
-  --input-bg: var(--nord6);
-  --color-search-input-border: var(--nord6);
-  --app-search-text: var(--nord3);
-}
-
-.theme_dark,
-.theme_moon_dark {
-  --nord-background: var(--nord0);
-  --nord-search-bg: var(--nord0);
-  --nord-search-border: var(--nord0);
-  --nord-foreground: var(--nord7);
+  --nord-search-border: var(--nord4);
+  --nord-foreground: var(--nord2);
   --nord-comment: var(--nord3);
   --nord-accent: var(--nord12);
   --nord-on-accent: var(--nord0);
   --nord-accent-text: var(--nord12);
-  --nord-blue: var(--nord8);
-  --nord-purple: var(--nord4);
+  --nord-blue: var(--nord10);
+  --nord-purple: var(--nord15);
   --nord-green: var(--nord14);
   --nord-orange: var(--nord12);
   --nord-title: var(--nord8);
 
   --search-result-title: var(--nord8);
   --result-item-title-border: transparent;
-  --color-search-input: var(--nord0);
-  --input-bg: var(--nord0);
-  --color-search-input-border: var(--nord0);
-  --app-search-text: var(--nord7);
+  --color-search-input: var(--nord6);
+  --input-bg: var(--nord6);
+  --color-search-input-border: var(--nord4);
+  --app-search-text: var(--nord2);
+}
+
+.theme_dark,
+.theme_moon_dark {
+  --nord-background: var(--nord0);
+  --nord-search-bg: var(--nord1);
+  --nord-search-border: var(--nord2);
+  --nord-foreground: var(--nord4);
+  --nord-comment: var(--nord3);
+  --nord-accent: var(--nord13);
+  --nord-on-accent: var(--nord0);
+  --nord-accent-text: var(--nord13);
+  --nord-blue: var(--nord8);
+  --nord-purple: var(--nord15);
+  --nord-green: var(--nord14);
+  --nord-orange: var(--nord12);
+  --nord-title: var(--nord8);
+
+  --search-result-title: var(--nord8);
+  --result-item-title-border: transparent;
+  --color-search-input: var(--nord1);
+  --input-bg: var(--nord1);
+  --color-search-input-border: var(--nord2);
+  --app-search-text: var(--nord4);
 }
 
 body {
