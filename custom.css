@@ -101,7 +101,6 @@
   --input-bg: var(--foxberry-bg);
   --color-search-input-border: var(--foxberry-line);
   --app-search-text: var(--foxberry-text);
-
 }
 
 .theme_dark,
@@ -133,7 +132,7 @@ body {
   color: var(--nord-foreground);
 }
 
-/* Search field: ayu accent outline while typing */
+/* Search field: Nord accent outline while typing */
 .search-form .search-input-container:focus-within {
   border-color: var(--nord-accent);
 }
