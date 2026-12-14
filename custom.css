@@ -46,50 +46,50 @@
 }
 
 :root {
-  --nord-background: #fcfcfc;
-  --nord-search-bg: #ffffff;
-  --nord-search-border: #edeff1;
-  --nord-foreground: #5c6166;
-  --nord-comment: #adaeb1;
-  --nord-accent: #f29718;
-  --nord-on-accent: #0d1017;
-  --nord-accent-text: #b25c00;
-  --nord-blue: #0078bc;
-  --nord-purple: #8e5cbd;
-  --nord-green: #557e00;
-  --nord-orange: #c74e00;
-  --nord-title: #009ae1;
+  --nord-background: var(--nord6);
+  --nord-search-bg: var(--nord6);
+  --nord-search-border: var(--nord6);
+  --nord-foreground: var(--nord3);
+  --nord-comment: var(--nord15);
+  --nord-accent: var(--nord12);
+  --nord-on-accent: var(--nord0);
+  --nord-accent-text: var(--nord11);
+  --nord-blue: var(--nord10);
+  --nord-purple: var(--nord10);
+  --nord-green: var(--nord1);
+  --nord-orange: var(--nord11);
+  --nord-title: var(--nord10);
 
-  --search-result-title: #009ae1;
+  --search-result-title: var(--nord10);
   --result-item-title-border: transparent;
-  --color-search-input: #ffffff;
-  --input-bg: #ffffff;
-  --color-search-input-border: #edeff1;
-  --app-search-text: #5c6166;
+  --color-search-input: var(--nord6);
+  --input-bg: var(--nord6);
+  --color-search-input-border: var(--nord6);
+  --app-search-text: var(--nord3);
 }
 
 .theme_dark,
 .theme_moon_dark {
-  --nord-background: #10141c;
-  --nord-search-bg: #141821;
-  --nord-search-border: #1b1f29;
-  --nord-foreground: #bfbdb6;
-  --nord-comment: #5a6673;
-  --nord-accent: #e6b450;
-  --nord-on-accent: #10141c;
-  --nord-accent-text: #e6b450;
-  --nord-blue: #59c2ff;
-  --nord-purple: #d2a6ff;
-  --nord-green: #a5dc01;
-  --nord-orange: #ff8f40;
-  --nord-title: #39bae6;
+  --nord-background: var(--nord0);
+  --nord-search-bg: var(--nord0);
+  --nord-search-border: var(--nord0);
+  --nord-foreground: var(--nord7);
+  --nord-comment: var(--nord3);
+  --nord-accent: var(--nord12);
+  --nord-on-accent: var(--nord0);
+  --nord-accent-text: var(--nord12);
+  --nord-blue: var(--nord8);
+  --nord-purple: var(--nord4);
+  --nord-green: var(--nord14);
+  --nord-orange: var(--nord12);
+  --nord-title: var(--nord8);
 
-  --search-result-title: #39bae6;
+  --search-result-title: var(--nord8);
   --result-item-title-border: transparent;
-  --color-search-input: #141821;
-  --input-bg: #141821;
-  --color-search-input-border: #1b1f29;
-  --app-search-text: #bfbdb6;
+  --color-search-input: var(--nord0);
+  --input-bg: var(--nord0);
+  --color-search-input-border: var(--nord0);
+  --app-search-text: var(--nord7);
 }
 
 body {
