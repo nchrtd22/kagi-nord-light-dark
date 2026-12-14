@@ -523,11 +523,6 @@ p.m-0 {
   background-color: var(--primary-100);
 }
 
-/* Body / Fonts */
-body {
-  font-family: Poppins, sans-serif !important;
-}
-
 /* Onboarding */
 .onboarding-tip {
   background: var(--crust) !important;
@@ -547,9 +542,6 @@ body {
 header .header-btn:hover {
   background-color: var(--background-color-sky);
   color: var(--crust);
-}
-header {
-  background: var(--crust) !important;
 }
 
 /* Citations */
